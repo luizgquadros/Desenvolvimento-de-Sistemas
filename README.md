@@ -1,12 +1,25 @@
-Java - Desenvolvimento de Sistemas
--
+# Desenvolvimento de Sistemas – Java
 
-- Primeira Atividade - Códigos e exercícios básicos iniciais.
+> Atividades desenvolvidas na disciplina de **Desenvolvimento de Sistemas**, no **2º ano do Ensino Médio Técnico** da **Etec Uirapuru**.
 
-- Segunda Atividade - Tipos de métodos e exercícios.
+Repositório com os códigos de exemplo e os exercícios de Java feitos em aula, do básico até a Programação Orientada a Objetos.
 
-- Terceira Atividade - Tipos de classes e exercícios.
+## Atividades
 
-- Quarta Atividade - Tipos de atributos e exercícios.
+| Atividade | Conteúdo |
+|---|---|
+| [Primeira Atividade](PrimeiraAtividade/) | Variáveis, operadores, condicionais, laços, vetores e matrizes |
+| [Segunda Atividade](SegundaAtividade/) | Tipos de métodos: simples, com parâmetros, com retorno, estáticos, abstratos, sobrecarga, sobrescrita, getters/setters e construtores |
+| [Terceira Atividade](TerceiraAtividade/) | Tipos de classes: concreta, abstrata, final, enum, record, sealed, interna, local, anônima e aninhada estática |
+| [Quarta Atividade](QuartaAtividade/) | Tipos de atributos: de instância, de classe, constantes, modificadores de acesso, transient, volatile, arrays e referências |
+| [Quinta Atividade](QuintaAtividade/) | Pilares da POO: abstração, encapsulamento e herança |
 
-- Quinta Atividade - Os 4 pilares do java e códigos exemplos.
+Os PDFs com as explicações e as listas de exercícios usados em aula estão em [`docs/`](docs/).
+
+## Tecnologias
+
+Java (JDK 17 ou superior).
+
+## Autor
+
+Luiz Quadros - https://github.com/luizgquadros
